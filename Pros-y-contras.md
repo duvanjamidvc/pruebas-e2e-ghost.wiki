@@ -1,4 +1,3 @@
-# Pros y contras
 ## Kraken
 ### Pros
 ### Contras
