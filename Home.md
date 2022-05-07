@@ -39,7 +39,7 @@ Se realizaron pruebas E2E con las herramientas Kraken y Cypress para la aplicaci
 
 -   A pesar de usar cucumber no tiene todas las funcionalidades del mismo
 
--   La documentación es escasa y la que existe debe ser complementada
+-   La documentación es escasa y la que existe falta ser complementada
 
 -   Por cada .feature genera un reporte lo cual dificulta el análisis de los resultados de la prueba
 
