@@ -42,3 +42,5 @@ Se realizaron pruebas E2E con las herramientas Kraken y Cypress para la aplicaci
 -   La documentación es pobre, escasa
 
 -   Por cada .feature genera un reporte lo cual dificulta el análisis de los resultados de la prueba
+
+-   Cuando se ejecutan los escenarios no permite cambiar el foco a otro programa mientras finalizan.
