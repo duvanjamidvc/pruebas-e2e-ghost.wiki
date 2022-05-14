@@ -1,5 +1,0 @@
-# Resemble JS
-
-## Pros
-
-## Contras
