@@ -1,2 +1,7 @@
 # Pruebas de regresión
+
+### [Pros y contras de herramientas de regresión visual](herramientas-regresión)
+
 # Pruebas end to end (E2E)
+
+### [Pros y contras de herramientas](herramientas-automatizacion)
