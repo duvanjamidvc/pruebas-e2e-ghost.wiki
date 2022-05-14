@@ -1,4 +1,4 @@
 ### Menú
 
-- [Pros - contras 1](herramientas-automatizacion)
-- [pros -contras 2](herramientas-regresión)
+- [Pros y contras de herramientas de regresión visual](herramientas-regresión)
+- [Pros y contras de herramientas E2E](herramientas-automatizacion)
