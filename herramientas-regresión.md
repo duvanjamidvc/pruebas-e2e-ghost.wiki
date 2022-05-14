@@ -4,6 +4,8 @@
 
 ### Pros
 -   Permite comparar de forma sencilla imágenes, devolviendo una comparativa y un análisis de los mismos.
+- Si ya se tienen diseñadas las pruebas en una herramienta que tenga la capacidad de tomar screenshots, con Resemble JS se puede hacer de manera fácil la comparación de las capturas tomadas.
+
 ### Contras
 -   Las diferencias son marcadas con un solo color, por lo que dificulta el análisis.
 -   No cuenta con una implementación para generación de reportes.
