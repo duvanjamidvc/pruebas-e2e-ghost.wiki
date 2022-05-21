@@ -1,6 +1,6 @@
 # Estrategias de generación de datos
 
-### [Estrategias de generación de datos](Estrategias)
+### [Estrategias de generación de datos](Estrategias-de-generación-de-datos)
 
 # Pruebas de regresión
 
