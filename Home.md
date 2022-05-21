@@ -1,3 +1,7 @@
+# Estrategias de generación de datos
+
+### [Estrategias de generación de datos](strategias)
+
 # Pruebas de regresión
 
 ### [Pros y contras de herramientas de regresión visual](herramientas-regresión)
